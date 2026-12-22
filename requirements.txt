@@ -1,0 +1,11 @@
+watchdog
+pynput
+psutil
+pywin32
+WMI
+requests
+scapy
+redis
+djangorestframework
+django-pwa
+django-redis
